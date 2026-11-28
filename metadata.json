@@ -1,0 +1,6 @@
+{
+  "name": "Bright Tulips International School",
+  "description": "Responsive K-12 international school showcase featuring academic programs, campus facilities, student testimonials, and admissions inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
